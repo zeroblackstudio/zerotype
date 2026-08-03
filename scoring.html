@@ -363,6 +363,12 @@
       $("brandNameInput").value = "";
       answers = {};
       currentIndex = 0;
+      // 저장 버튼 초기화
+      const saveBtn = $("saveBtn");
+      saveBtn.disabled = false;
+      saveBtn.textContent = "구글 시트에 저장하기";
+      $("saveStatus").textContent = "";
+      $("saveStatus").className = "save-status";
       setScreen("introScreen");
     });
   </script>
